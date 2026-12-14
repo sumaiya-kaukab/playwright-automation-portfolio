@@ -1,16 +1,19 @@
 # Playwright Automation Portfolio
 
 ## About This Project
+
 This project contains end-to-end UI automation tests built using Playwright and JavaScript.
 
 The tests use the SauceDemo demo application to practice real-world QA automation scenarios.
 
 ## Tools & Technologies
+
 - Playwright
 - JavaScript
 - Node.js
 - Visual Studio Code
-- Git (planned)
+- Git
+- GitHub
 
 ## Test Scenarios
 
@@ -26,10 +29,16 @@ The tests use the SauceDemo demo application to practice real-world QA automatio
 
 ## Project Structure
 
-- `tests/` – Automated test cases
-- `utils/` – Reusable helper functions
-- `playwright.config.js` – Playwright configuration
-- `package.json` – Project dependencies
+- `tests/` – Contains separate test specification files for different UI scenarios.
+- `utils/` – Contains reusable helper functions, including the login helper (`login.js`).
+- `playwright.config.js` – Playwright configuration.
+- `package.json` – Project dependencies and scripts.
+
+## Test Organization
+
+The tests are organised into separate specification files inside the `tests/` folder. This makes individual scenarios easier to maintain and execute.
+
+A reusable login helper is maintained in `utils/login.js`. It contains the common login steps and can be imported into multiple test files, reducing code duplication and improving maintainability.
 
 ## How to Run Tests
 
@@ -47,13 +56,16 @@ npx playwright show-report
 
 ## Test Results
 
-Latest Chromium execution:
+Latest recorded Chromium execution:
+
 - Total tests: 11
 - Passed: 11
 - Failed: 0
 
 ## Application Under Test
-https://www.saucedemo.com/
+
+[https://www.saucedemo.com/](https://www.saucedemo.com/)
 
 ## Author
+
 QA Automation Portfolio Project
